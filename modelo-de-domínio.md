@@ -1,1 +1,1 @@
-![](https://www.gliffy.com/go/view/11932697.png)
+![](http://i.imgur.com/8XLlB9H.png)
